@@ -1,6 +1,6 @@
 Welcome to the pirates-of-the-woo wiki!
 
-Pirates of the Woo is a gaming guild the started in October 2021 with an initial focus on the play to earn blockchain game, Star Atlas. As the guild grows in the years to come we may expand to include other games, depending upon the wishes and voting from the guild members.
+Pirates of the Woo is a gaming guild that started in October 2021 with an initial focus on the play to earn blockchain game, Star Atlas. As the guild grows in the years to come we may expand to include other games, depending upon the wishes and voting from the guild members.
 
 Pirates of the Woo are all members of the Psychic Nerds. If you wish to join our guild you can do so by joining the [Psychic Nerds Patreon](https://www.patreon.com/psychicnerds), and then find us in the Pirates of the Woo section on the Psychic Nerds Discord server. We look forward to having fun and profiting in the metaverse with you.
 
