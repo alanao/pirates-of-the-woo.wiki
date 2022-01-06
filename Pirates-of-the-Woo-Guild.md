@@ -12,23 +12,23 @@ The guild member NFT will entitle a guild member to use shared guild assets like
 
 ## Guild Board of Directors (elections held annually)
 
-President: Alana
-Vice President: Tech Cowgirl
-Secretary: Sam
-Treasurer: MooAnt
-Researchers: Drill and Fill and Human Avatar
-Marketing: Marlon Gone Surfing
-Ambassador: Anthony
+* President: Alana
+* Vice President: Tech Cowgirl
+* Secretary: Sam
+* Treasurer: MooAnt
+* Researchers: Drill and Fill and Human Avatar
+* Marketing: Marlon Gone Surfing
+* Ambassador: Anthony
 
 
 ## DAO Decisions from Voting  
 
-(12/12/2021)  Should we as a guild stake our ships from the treasury when it becomes available in the STAR ATLAS mini-game (Yes)
-(12/12/2021)  Should board member elections be held at the beginning of each year? (Yes)
-(12/12/2021)  Should there be term limitations (No)
-(12/12/2021)  Should we have the ability to conduct a no confidence vote for board members? (Yes)
-(12/12/2021)  Should we spend 2 SOL from our treasury to buy Star Atlas (POLIS)? (Yes)
-(12/19/2021)  Should we swap 50% of our monthly earnings from staking the ships into Polis? (Yes)
+* (12/12/2021)  Should we as a guild stake our ships from the treasury when it becomes available in the STAR ATLAS mini-game (Yes)
+* (12/12/2021)  Should board member elections be held at the beginning of each year? (Yes)
+* (12/12/2021)  Should there be term limitations (No)
+* (12/12/2021)  Should we have the ability to conduct a no confidence vote for board members? (Yes)
+* (12/12/2021)  Should we spend 2 SOL from our treasury to buy Star Atlas (POLIS)? (Yes)
+* (12/19/2021)  Should we swap 50% of our monthly earnings from staking the ships into Polis? (Yes)
 
 
 
