@@ -13,8 +13,14 @@ The guild member NFT will entitle a guild member to use shared guild assets like
 At this time only donations can be made to the Pirates of the Woo guild.  It is not yet possible to invest in the guild, but by becoming a guild member you will be eligible to buy Pirates of the Woo (PWOO) DAO tokens when they become available, by doing so you are supporting the guild and in turn you will be rewarded with a percentage of our earnings. 
 
 ## Tokenomics
+_Who wants to help me think this out? Please click "Edit" to add your ideas below_
 
-Who wants to help me think this out? Please click "Edit" to add your ideas below
+* Initial offering to guild members only at offering price of $2 per DAO token
+
+* Maximum Supply: 1,000,000
+
+* Tokens will be held in the guild treasury and can be purchased from the Guild treasury and can only be sold within the Pirates of the Woo to other guild members who hold a membership NFT.  
+
 
 ### Guild earnings distribution
 Initially 75% of Guild earnings goes to the guild treasury and 25% of the guild earnings are distributed equally among PWOO holders who also hold a current year Guild membership NFT in their wallet. These percentages as with any decision can always be brought to a vote. This gives people a way to invest in the guild and it also helps build our guilds treasury and sets us up to be more successful in the metaverse.
