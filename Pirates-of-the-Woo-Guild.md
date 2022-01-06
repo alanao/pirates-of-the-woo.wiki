@@ -18,7 +18,7 @@ _Who wants to help me think this out? Please click "Edit" to add your ideas belo
 * Initial offering to guild members only at offering price of $2 per DAO token
 
 * Maximum Supply: 1,000,000
-
+* Token release schedule is 20,000 per month, and it will take 50 months (4.16 years) for the entire supply to be released from the treasury, which means the full Star Atlas game should be out by the time all PWOO tokens have been relased.
 * Tokens will be held in the guild treasury and can be purchased from the Guild treasury and can only be sold within the Pirates of the Woo to other guild members who hold a membership NFT.  
 
 ### Guild revenue streams
