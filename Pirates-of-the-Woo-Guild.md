@@ -27,6 +27,7 @@ _Who wants to help me think this out? Please click "Edit" to add your ideas belo
 
 ### Guild costs
 * Insurance
+* Legal
 
 ### Guild profit distribution
 Initially 75% of Guild profit goes to the guild treasury and 25% of the guild profit are distributed equally among PWOO holders who also hold a current year Guild membership NFT in their wallet. These percentages as with any decision can always be brought to a vote. This gives people a way to invest in the guild and it also helps build our guilds treasury and sets us up to be more successful in the metaverse.
