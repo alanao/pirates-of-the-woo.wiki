@@ -10,6 +10,21 @@ We mint an annual collection of NFTs on Solana and distribute one to all guild m
 
 The guild member NFT will entitle a guild member to use shared guild assets like space ships, although we must work out how insurance of these assets will work first. If guild members want to buy a larger stake in the guild and earn dividends based on how profitable the guild is then   guild members who are in possession of the guild member NFT will be allowed to make further investments in the guild by purchasing our DAO/DAC token (PWOO) which will be created on the Solana blockchain.  
 
+At this time only donations can be made to the Pirates of the Woo guild.  It is not yet possible to invest in the guild, but by becoming a guild member you will be eligible to buy Pirates of the Woo (PWOO) DAO tokens when they become available, by doing so you are supporting the guild and in turn you will be rewarded with a percentage of our earnings. 
+
+## Tokenomics
+
+Who wants to help me think this out? Please click "Edit" to add your ideas below
+
+### Guild earnings distribution
+Initially 75% of Guild earnings goes to the guild treasury and 25% of the guild earnings are distributed equally among PWOO holders who also hold a current year Guild membership NFT in their wallet. These percentages as with any decision can always be brought to a vote. This gives people a way to invest in the guild and it also helps build our guilds treasury and sets us up to be more successful in the metaverse.
+
+
+
+
+
+# Guild Administration
+
 ## Guild Board of Directors (elections held annually)
 
 * President: Alana
