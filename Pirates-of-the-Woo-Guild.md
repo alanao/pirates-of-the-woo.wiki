@@ -10,3 +10,10 @@ We mint an annual collection of NFTs on Solana and distribute one to all guild m
 
 The guild member NFT will entitle a guild member to use shared guild assets like space ships, although we must work out how insurance of these assets will work first. If guild members want to buy a larger stake in the guild and earn dividends based on how profitable the guild is then   guild members who are in possession of the guild member NFT will be allowed to make further investments in the guild by purchasing our DAO/DAC token (PWOO) which will be created on the Solana blockchain.  
 
+## DAO Decisions from Voting  
+
+Proposal 1 (12/12/2021)  Should we as a guild stake our ships from the treasury when it becomes available in the STAR ATLAS mini-game (Yes 32 votes)
+Proposal 2 (12/12/2021)  Should board member elections be held at the beginning of each year?
+
+
+
