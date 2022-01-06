@@ -21,6 +21,9 @@ _Who wants to help me think this out? Please click "Edit" to add your ideas belo
 
 * Tokens will be held in the guild treasury and can be purchased from the Guild treasury and can only be sold within the Pirates of the Woo to other guild members who hold a membership NFT.  
 
+### Guild revenue streams
+* Staking assets
+* Mining operations, minting and selling in game NFTs
 
 ### Guild earnings distribution
 Initially 75% of Guild earnings goes to the guild treasury and 25% of the guild earnings are distributed equally among PWOO holders who also hold a current year Guild membership NFT in their wallet. These percentages as with any decision can always be brought to a vote. This gives people a way to invest in the guild and it also helps build our guilds treasury and sets us up to be more successful in the metaverse.
